@@ -1,0 +1,98 @@
+/* Shared stylesheet for all three pages */
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #1c1c1c;
+  background-color: #eef6fb;
+  margin: 0;
+}
+
+header {
+  background-color: #0b2a4a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+h2 {
+  color: #0b2a4a;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #17497d;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a {
+  color: #0b4fa3;
+}
+
+img {
+  max-width: 100%;
+}
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  font-size: 14px;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  flex: 1 1 200px;
+  background-color: white;
+  border: 2px solid #17497d;
+  padding: 10px;
+}
+
+button {
+  font-size: 16px;
+  background-color: #17497d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b2a4a;
+}
+
+.message {
+  font-weight: bold;
+  color: #0b5d1e;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  padding: 15px;
+}
